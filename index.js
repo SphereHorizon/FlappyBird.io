@@ -21,8 +21,8 @@ img = new Image();
 img.src = "./img/flappy-bird-set.png";
 
 // GAME'S SETTINGS
-const gravity = 0.6;
-const speed = 7;
+const gravity = 1.2;
+const speed = 15;
 const birdWidth = 51;
 const birdHeight = 36;
 const jump = -11.5;
@@ -237,10 +237,12 @@ function display() {
     );
   }
 
-  window.requestAnimationFrame(display);
+  window.requestAnimationFrame(display); // that mean the function
 }
 
+//1
 img.onload = display();
+
 window.onclick = () => {
   gameplaying = true;
 };
